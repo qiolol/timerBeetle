@@ -7,7 +7,7 @@
 
 # I use this by aliasing it to "t" in ~/.bashrc,
 #     alias t="path/to/timerBeetle.py"
-# and easily calling it in a dropdown terminal like Yakuake.
+# and easily calling it in a dropdown terminal.
 #     Dropdown,
 #     punch in "t 20",
 #     rollup,
@@ -151,14 +151,14 @@ def parseTimeInSecs():
                     sys.exit(1)
 
         return totalSecs
-        
+
 def playAlarm():
     players = [
         ['pw-play'],          # PipeWire
         ['paplay'],           # PulseAudio / pipewire-pulse
         ['aplay', '-q'],      # Pure ALSA (oldschool)
     ]
-    
+
     for player in players:
         if shutil.which(player[0]):
             subprocess.Popen(player + [ALARM_SOUND_PATH])

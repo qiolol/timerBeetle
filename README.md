@@ -11,11 +11,11 @@ This can be used for cooking, Pomodoro, ... (that's about all I use it for), wit
 
 ![example clip of timer starting](./example_start.gif)
 
-When finished, it plays an alarm sound using aplay (alsa-utils package)...
+When finished, it plays an alarm sound...
 
 ![example clip of timer finishing](./example_end.gif)
 
-...and shows a notification using notify-send (libnotify package).
+...and shows a notification using `notify-send` (from the `libnotify` package).
 
 ![example clip of timer notification](./example_notif.gif)
 
@@ -35,7 +35,7 @@ By default, numbers are minutes. Format for other time units like days, hours, a
 # "1d12h30m30s" = 1 day, 12 hours, 30 minutes, 30 seconds
 ```
 
-I use it with a dropdown terminal (Yakuake, as shown above) that can quickly be rolled back up and not take up permanent screen real estate, and, for brevity, I alias it to the command `t` by putting this line in `~/.bashrc`: `alias t="/the/path/to/timerBeetle.py"`
+I use it with a dropdown terminal that can quickly be rolled back up and not take up permanent screen real estate, and, for brevity, I alias it to the command `t` by putting this line in `~/.bashrc`: `alias t="/the/path/to/timerBeetle.py"`
 
 To customize the alarm sound, replace the file `assets/alarm_sound.wav`.
 
